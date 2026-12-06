@@ -1,3 +1,4 @@
+
 # name="小高"
 # print(name)
 # age=18
@@ -36,3 +37,9 @@ if score>=60:
     print("及格")
 else:
     print("不及格")
+
+nums=[9,21,45,98]
+for i in nums:
+    if i>6:
+        print(i)
+
