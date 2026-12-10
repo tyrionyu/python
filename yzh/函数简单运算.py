@@ -10,7 +10,7 @@ def js(a,op,b):
     elif op=='-':
         return a-b
 while True: 
-    op=input("请输入运算符:+、-、*、|、或q退出")
+    op=input("请输入运算符:+、-、*、|、或q退出:")
     if op=='q':
         break
     try:

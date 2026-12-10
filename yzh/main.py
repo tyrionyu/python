@@ -32,14 +32,21 @@
 #     print("你已经成年了")   
 # else:
 #     print("你还未成年")
-score=85
-if score>=60:
-    print("及格")
-else:
-    print("不及格")
+# score=85
+# if score>=60:
+#     print("及格")
+# else:
+#     print("不及格")
 
-nums=[9,21,45,98]
-for i in nums:
-    if i>6:
-        print(i)
+# nums=[9,21,45,98]
+# for i in nums:
+#     if i>6:
+#         print(i)
 
+# s='Hello'
+# print(s.upper())
+
+nums=[3,5,8,7,12,7]
+# for num in nums:
+#     if num>6:
+#         print(num)
